@@ -6,6 +6,18 @@ Determine whether a grant-funded biological-computing research and workforce
 pilot in Rumford can be made technically sound, legally eligible, safe,
 financially sustainable, and publicly acceptable.
 
+## Community stewardship intent
+
+The project is also motivated by its initiator's long experience living in
+Rumford and a desire to contribute to practical repair, renewal, and
+opportunity. This is a personal motivation, not an official assessment or a
+claim that residents share a single view of the town. The
+[stewardship and renewal framework](community/rumford-stewardship-and-renewal.md)
+sets out how that motivation should translate into listening, evidence-based
+work, local workforce pathways, careful adaptive reuse, and public
+accountability. The project is one possible contribution, not a solution to
+every challenge facing Rumford.
+
 ## Provisional objectives
 
 1. Validate equipment capabilities, operating requirements, lifecycle, and
@@ -22,6 +34,9 @@ financially sustainable, and publicly acceptable.
    non-binding or binding commitments as appropriate.
 7. Provide residents and decision-makers with clear, evidence-qualified
    information and a genuine opportunity to question the proposal.
+8. Test whether the project can create measurable local value through paid,
+   job-linked training, suitable local procurement, and careful reuse without
+   overstating jobs, public benefits, or community support.
 
 ## Scope
 

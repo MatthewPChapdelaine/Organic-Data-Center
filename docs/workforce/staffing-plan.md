@@ -25,5 +25,9 @@ partners.
 
 The source proposes relationships with the University of Maine at Farmington
 and Central Maine Community College. These are outreach targets only until
-each institution confirms interest and scope in writing. See
-[`partnership-pipeline.md`](partnership-pipeline.md).
+each institution confirms interest and scope in writing. The proposed
+[local workforce transition program](local-workforce-transition-program.md)
+sets out a conditional, job-linked pathway. It does not guarantee training
+funding, local hires, or replacement of regional job losses. Validate each
+role's demand, requirements, pay, and funding before advertising a position.
+See [`partnership-pipeline.md`](partnership-pipeline.md).

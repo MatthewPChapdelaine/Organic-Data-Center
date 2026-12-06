@@ -3,6 +3,15 @@
 This draft deliberately distinguishes the proposal from established facts.
 Update it when source claims are verified or project decisions are made.
 
+### Why is this project being considered for Rumford?
+
+The initiator says their years living in Rumford have led them to want to
+contribute to practical repair, local opportunity, and careful modernization.
+That is a personal motivation, not an official diagnosis of the town or a
+claim that all residents agree. The project must listen to community
+priorities, show evidence of public value, and remain open to revision or
+stopping if the case is not supported.
+
 ### Is this project approved or funded?
 
 No approval or grant award is documented in the supplied materials. The

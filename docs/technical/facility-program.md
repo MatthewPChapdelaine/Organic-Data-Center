@@ -26,6 +26,13 @@ receiving, storage, waste holding, walls, and code-required clearances.
   public or clean areas.
 - Confirm fire protection, egress, accessibility, occupancy, and any change of
   use with the applicable authorities and design professionals.
+- Document the building's existing and character-defining features with
+  qualified review and community input before fixing modernization choices.
+  Integrate new infrastructure carefully while meeting current accessibility,
+  fire/life-safety, structural, energy, and workplace requirements; historic
+  character is not a reason to accept unsafe or inaccessible conditions. See
+  the [local workforce transition program](../workforce/local-workforce-transition-program.md)
+  for the linked preservation and job-pathway approach.
 
 ## Deliverables before site selection
 

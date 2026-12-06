@@ -18,6 +18,11 @@ and future fee-based remote research access.
 
 - Potential adaptive reuse of existing space rather than greenfield
   construction.
+- The initiator's stated motivation is to contribute practical repair,
+  workforce opportunity, and careful modernization in a community where they
+  have lived for many years. This personal perspective is not an official
+  finding or a claim that all residents share it; see the
+  [stewardship and renewal framework](community/rumford-stewardship-and-renewal.md).
 - A research and workforce concept that combines laboratory operations with
   computing and networking.
 - Biological-computing racks may have a much lower **compute-rack** electrical
