@@ -1,0 +1,56 @@
+requirement_id,domain,requirement,source_or_basis,verification_method,acceptance_evidence,gate,status
+REQ-001,Governance,Project authority and spending limits shall be documented before feasibility work is represented as authorized,Project governance,Inspection,Approved authorization memo,G0,Open
+REQ-002,Governance,Every material project claim shall have an evidence source and status,Source register,Inspection,Current claim register entry,G0,Open
+REQ-003,Governance,Material changes shall be reviewed for scope schedule cost and compliance impacts,Change control,Inspection,Approved change record,G0,Open
+REQ-004,Governance,No construction or procurement shall begin without a separate authorized decision,Stage-gate control,Inspection,Decision record and purchase/construction authorization,G4,Open
+REQ-005,Governance,Project decisions shall identify authority rationale and conditions,Decision management,Inspection,Completed decision-log entry,All,Open
+REQ-006,Market,The service price unit shall be explicitly defined before revenue is forecast,Source ambiguity,Analysis,Written vendor and market validation,G1,Open
+REQ-007,Market,Customer demand evidence shall distinguish interest from purchasing intent,Market validation,Review,Documented interviews or commitments with limitations,G1,Open
+REQ-008,Market,Service capacity estimates shall account for downtime and maintenance,Operating assumption,Analysis,Capacity model with availability assumptions,G1,Open
+REQ-009,Technology,Vendor specifications shall identify exact product configuration and included systems,Technology validation,Inspection,Vendor-dated specification,G1,Open
+REQ-010,Technology,Compute rack power shall be separately reported from whole-building load,Energy claim qualification,Analysis,Load schedule with boundary definitions,G2,Open
+REQ-011,Technology,Supported workloads and unsupported use cases shall be documented,Service suitability,Demonstration,Workload test report and vendor limits,G1,Open
+REQ-012,Technology,Equipment service life and replacement terms shall be supported by evidence,Lifecycle uncertainty,Inspection,Vendor statement and lifecycle cost model,G1,Open
+REQ-013,Site,Site control path shall be documented before site-specific funding commitments,Site feasibility,Inspection,Owner documentation and conditional site terms,G2,Open
+REQ-014,Site,Room area schedule shall reconcile gross area and circulation,Space program,Analysis,Reviewed test fit and area schedule,G2,Open
+REQ-015,Site,Building condition and hazardous material risks shall be assessed,Adaptive reuse,Inspection,Qualified existing-condition reports,G2,Open
+REQ-016,Site,Applicable land use and change-of-use processes shall be identified,Permitting,Review,Written authority/pathway record,G2,Open
+REQ-017,Site,Accessibility egress fire and occupancy requirements shall be reviewed,Code compliance,Review,Qualified code analysis,G2,Open
+REQ-018,Electrical,Connected load schedule shall include all proposed major equipment,Utility planning,Analysis,Engineer-reviewed equipment/load schedule,G2,Open
+REQ-019,Electrical,Backup power sizing shall use defined critical loads and autonomy,Continuity design,Analysis,Engineer basis of design,G2,Open
+REQ-020,Electrical,Annual energy estimates shall state load factor and hours,Energy reporting,Analysis,Reproducible calculation with assumptions,G2,Open
+REQ-021,Network,Primary and failover routes shall be evaluated for physical diversity,Connectivity,Inspection,Provider route/service evidence,G2,Open
+REQ-022,Facility,Environmental conditions shall be based on vendor requirements and engineering,Facility design,Review,Approved basis of design,G4,Open
+REQ-023,Biosafety,Actual materials and procedures shall receive qualified institutional review,Institutional governance,Review,Written determination before handling,G2,Open
+REQ-024,Biosafety,Containment classification shall not be assumed from proposal language,Source claim qualification,Review,Written determination for defined work,G2,Open
+REQ-025,Biosafety,Personnel shall be trained and authorized before assigned duties,Workforce safety,Inspection,Competency and authorization records,G5,Open
+REQ-026,Biosafety,Incident and stop-work authority shall be documented,Safe operations,Review,Approved response and escalation plan,G5,Open
+REQ-027,Waste,Each waste stream shall have a documented classification and disposal route,Environmental compliance,Inspection,Approved waste register and contracts,G4,Open
+REQ-028,Regulatory,Required permits registrations and inspections shall be tracked to closure,Permitting,Inspection,Current permit matrix and evidence,G4,Open
+REQ-029,Organization,Applicant and operating entity eligibility shall be assessed per funding program,Funding compliance,Review,Eligibility matrix with primary sources,G3,Open
+REQ-030,Funding,Project budget shall reconcile total uses and identified sources,Financial control,Analysis,Approved sources-and-uses statement,G3,Open
+REQ-031,Funding,Local match shall have authority valuation and allowability evidence,Match requirement,Inspection,Documented match file,G3,Open
+REQ-032,Funding,Grant reimbursement timing and bridge cash shall be modeled,Financial sustainability,Analysis,Cash-flow scenario,G3,Open
+REQ-033,Funding,Grant costs shall be linked to applicable program rules,Grant compliance,Inspection,Cost eligibility map,G3,Open
+REQ-034,Procurement,Procurement shall follow applicable funder and entity requirements,Grant/entity rules,Audit,Procurement plan and competition record,G4,Open
+REQ-035,Procurement,Vendor selection shall document evaluation criteria and conflicts,Procurement integrity,Audit,Approved evaluation report,G4,Open
+REQ-036,Procurement,Contracts shall define support warranty data and termination boundaries,Contract risk,Review,Executed reviewed contract,G4,Open
+REQ-037,Workforce,Staffing shall be based on validated workload and approved funding,Operating model,Analysis,Costed staffing plan,G3,Open
+REQ-038,Workforce,Required competencies shall be verified before independent duties,Training control,Inspection,Training matrix and records,G5,Open
+REQ-039,Security,Customer access shall not control life-safety or facility systems,Architecture boundary,Test,Reviewed network design and access tests,G5,Open
+REQ-040,Security,Access shall use named identities and least privilege,Security baseline,Test,Access review and test evidence,G5,Open
+REQ-041,Security,Customer data ownership retention and deletion shall be defined,Service terms,Review,Approved customer terms and data schedule,G5,Open
+REQ-042,Security,Backup restoration and incident response shall be tested,Operational resilience,Test,Exercise and restore reports,G5,Open
+REQ-043,Commissioning,Acceptance criteria shall be defined before commissioning tests,Quality control,Inspection,Approved test scripts and criteria,G5,Open
+REQ-044,Commissioning,Defects shall be closed or explicitly accepted by authority,Construction closeout,Inspection,Deficiency log and acceptance record,G5,Open
+REQ-045,Operations,Operational energy shall distinguish rack loads from facility loads,Public accuracy,Measurement,Separate meter data and reporting method,G6,Open
+REQ-046,Operations,Service launch shall require all approvals training and readiness evidence,Stage gate,Review,Signed launch readiness decision,G5,Open
+REQ-047,Community,Public materials shall state material uncertainties and project status,Public accountability,Review,Claim review checklist,G3,Open
+REQ-048,Community,Public questions shall have an owner and documented disposition,Engagement process,Inspection,Current response log,G3,Open
+REQ-049,Benefits,Workforce and community outcomes shall use disclosed methods and boundaries,Impact reporting,Analysis,Published benefit report,G6,Open
+REQ-050,Closeout,Wind-down triggers and asset/data disposition shall be defined before build,Continuity,Review,Approved closure plan,G4,Open
+REQ-051,Closeout,Continuation shall be decided using actual cost demand and compliance evidence,Financial sustainability,Review,Quarterly evaluation and gate decision,G6,Open
+REQ-052,Environment,Water air noise and waste impacts shall be assessed for the selected site,Site impact,Review,Qualified environmental assessment,G2,Open
+REQ-053,Environment,Resource claims shall use measured or clearly bounded estimates,Public accuracy,Analysis,Measurement records and methods,G6,Open
+REQ-054,Data,Research operational and customer data shall have separate access rules,Data governance,Inspection,Approved data classification and access matrix,G5,Open
+REQ-055,Records,Grant and project records shall meet retention and audit requirements,Funding compliance,Audit,Records schedule and evidence archive,G3,Open

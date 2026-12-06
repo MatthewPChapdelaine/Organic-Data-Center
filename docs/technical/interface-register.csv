@@ -1,0 +1,11 @@
+interface_id,from,to,information_or_utility,owner,dependency,verification,open_questions
+IF-01,Utility service,Electrical distribution,Incoming capacity and service conditions,Facilities lead,Site selection,Utility letter and engineer review,Capacity upgrade lead time and cost
+IF-02,UPS,Critical equipment,Backup power and transfer behavior,Electrical engineer,Load schedule,Approved test,Required autonomy and safe-state behavior
+IF-03,Generator,Essential loads,Standby power and fuel,Electrical engineer,Permits and critical-load plan,Qualified commissioning test,Emissions noise fuel storage
+IF-04,HVAC,Compute and lab rooms,Temperature humidity filtration and alarms,Mechanical engineer,Vendor envelope and biosafety review,Measurement and trend review,Setpoints redundancy and response
+IF-05,Gas system,Equipment if required,Supply pressure purity and monitoring,Facilities lead,Vendor specification and safety review,Qualified installation verification,Whether gas is required and applicable approvals
+IF-06,Carrier,Network demarcation,Primary connectivity,Network lead,Site serviceability,Provider acceptance,Route and service-level terms
+IF-07,Backup carrier,Network demarcation,Failover connectivity,Network lead,Physical route review,Failover test,True path diversity
+IF-08,Control plane,Compute equipment,Commands telemetry and logs,Technical lead,Vendor SDK and support,Vendor-supported test,Permissions and safe-state limits
+IF-09,Customer interface,Research service,Identity workload submission and results,Security lead,Data governance,Security and usability tests,Data locations and retention
+IF-10,Waste contractor,Facility,Waste pickup and custody,Operations lead,Classification and permits,Contract and manifest review,Authorized waste streams

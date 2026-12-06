@@ -1,0 +1,118 @@
+wbs_id,workstream,work_package,gate,depends_on,deliverable,acceptance_criterion,owner,status
+1.1,Governance,Name sponsor and decision authority,G0,,Authority memo,Named sponsor and written authority limits,Unassigned,Not started
+1.2,Governance,Approve feasibility scope and spending cap,G0,1.1,Feasibility authorization,Scope exclusions and cap formally approved,Unassigned,Not started
+1.3,Governance,Establish meeting and escalation cadence,G0,1.1,Governance calendar,Owners and escalation route documented,Unassigned,Not started
+1.4,Governance,Adopt decision and change controls,G0,1.1,Control procedures,Approver and record fields defined,Unassigned,Not started
+1.5,Governance,Create controlled document repository,G0,1.2,Document index,Version owner and access rules assigned,Unassigned,Not started
+1.6,Governance,Define public-record and records-retention approach,G0,1.1,Records plan,Qualified review completed for applicable obligations,Unassigned,Not started
+1.7,Governance,Create initial stakeholder map,G0,1.2,Stakeholder register,Groups and engagement purpose recorded,Unassigned,Not started
+1.8,Governance,Approve feasibility communications boundaries,G0,1.2,Messaging protocol,No-commitment and claim-review rules approved,Unassigned,Not started
+1.9,Governance,Run G0 readiness review,G0,1.1;1.2;1.3;1.4;1.5,Gate record,All G0 criteria accepted or explicitly deferred,Unassigned,Not started
+2.1,Technology,Request vendor product and rack specifications,G1,1.9,Vendor specification pack,Configuration and scope of quoted power documented,Unassigned,Not started
+2.2,Technology,Confirm product availability and lead time,G1,2.1,Availability statement,Vendor-dated lead time and constraints recorded,Unassigned,Not started
+2.3,Technology,Obtain price and service quotation,G1,2.1,Vendor quotation,Price scope warranty and exclusions listed,Unassigned,Not started
+2.4,Technology,Validate workload suitability,G1,2.1,Workload assessment,Representative workloads tested or limitation documented,Unassigned,Not started
+2.5,Technology,Validate lifecycle and replacement assumptions,G1,2.1,Lifecycle evidence,Useful-life definition and refresh costs supported,Unassigned,Not started
+2.6,Technology,Review vendor support and exit terms,G1,2.3,Support assessment,Response service parts and termination terms reviewed,Unassigned,Not started
+2.7,Technology,Build technical claim evidence file,G1,2.1;2.4;2.5,Claim updates,Material claims have sources and limitations,Unassigned,Not started
+2.8,Technology,Review technology risks and alternatives,G1,2.4;2.5,Options analysis,At least one no-build or alternate-technology case compared,Unassigned,Not started
+2.9,Technology,Run G1 technical readiness review,G1,2.1;2.3;2.4;2.5,Gate record,Technical evidence is sufficient for site concept work,Unassigned,Not started
+3.1,Market,Define candidate user segments,G1,1.9,Segment map,Segments tied to testable use cases,Unassigned,Not started
+3.2,Market,Conduct structured customer discovery,G1,3.1,Interview summary,Interview method and non-identifying findings documented,Unassigned,Not started
+3.3,Market,Clarify service pricing unit,G1,2.1;3.1,Pricing definition,Price basis is explicit and vendor/customer checked,Unassigned,Not started
+3.4,Market,Test demand at alternative price points,G1,3.2;3.3,Demand evidence,Responses distinguish interest from purchasing intent,Unassigned,Not started
+3.5,Market,Estimate reachable service capacity,G1,2.4;3.2,Capacity model,Usable capacity accounts for downtime and maintenance,Unassigned,Not started
+3.6,Market,Assess competing research services,G1,3.1,Alternatives analysis,Comparable alternatives and differentiation documented,Unassigned,Not started
+3.7,Market,Draft customer discovery report,G1,3.2;3.4;3.6,Market report,Limitations and sample bias are stated,Unassigned,Not started
+3.8,Market,Run G1 market readiness review,G1,3.3;3.4;3.5;3.7,Gate record,No unsupported utilization or revenue claim is used,Unassigned,Not started
+4.1,Site,Identify candidate buildings,G2,1.9,Candidate list,Owner contact and basic suitability recorded,Unassigned,Not started
+4.2,Site,Confirm site control and lease path,G2,4.1,Site control memo,No binding commitment without approval,Unassigned,Not started
+4.3,Site,Collect existing plans and surveys,G2,4.1,Existing conditions file,Source and date of drawings identified,Unassigned,Not started
+4.4,Site,Complete building condition review,G2,4.3,Condition report,Qualified reviewer lists defects and constraints,Unassigned,Not started
+4.5,Site,Review zoning and change-of-use requirements,G2,4.1,Planning determination,Applicable authorities and process documented,Unassigned,Not started
+4.6,Site,Review code accessibility and life safety,G2,4.3,Code review,Required design and approvals identified,Unassigned,Not started
+4.7,Site,Complete environmental due diligence,G2,4.1,Environmental review,Required investigations and findings documented,Unassigned,Not started
+4.8,Site,Score candidate site options,G2,4.4;4.5;4.6;4.7,Site scorecard,Scoring uses approved criteria and evidence,Unassigned,Not started
+4.9,Site,Recommend preferred site or no-site decision,G2,4.8,Site recommendation,Downside and unresolved items visible to decision maker,Unassigned,Not started
+4.10,Site,Run G2 site readiness review,G2,4.5;4.6;4.7;4.9,Gate record,Site is suitable for concept design only,Unassigned,Not started
+5.1,Engineering,Prepare room data sheets,G2,4.3,Room data sheets,Area use and design criteria have owners,Unassigned,Not started
+5.2,Engineering,Reconcile gross and net area schedule,G2,5.1,Area reconciliation,Rooms circulation and service area fit documented envelope,Unassigned,Not started
+5.3,Engineering,Inventory connected equipment loads,G2,2.1,Equipment load list,Source ratings and duty assumptions recorded,Unassigned,Not started
+5.4,Engineering,Develop facility electrical load estimate,G2,5.3,Load estimate,Rack and whole-building loads separately identified,Unassigned,Not started
+5.5,Engineering,Assess HVAC and environmental-control needs,G2,5.1;5.3,HVAC basis,Vendor and room loads reviewed by qualified engineer,Unassigned,Not started
+5.6,Engineering,Assess UPS and generator concept,G2,5.4,Critical-load concept,Autonomy and starting loads define preliminary sizing,Unassigned,Not started
+5.7,Engineering,Confirm fiber serviceability and route diversity,G2,4.1,Carrier evidence,Quotes and physical diversity assumptions documented,Unassigned,Not started
+5.8,Engineering,Develop concept retrofit estimate,G2,5.1;5.4;5.5;5.6,Cost estimate,Scope exclusions contingency and basis disclosed,Unassigned,Not started
+5.9,Engineering,Review concept design risks,G2,5.8,Design review record,Independent comments dispositioned,Unassigned,Not started
+5.10,Engineering,Approve design basis for grant planning,G2,5.2;5.7;5.8;5.9,Design basis,No construction authorization implied,Unassigned,Not started
+6.1,Biosafety,Define proposed materials and activity boundary,G2,2.1,Activity description,Actual materials and intended work are explicit,Unassigned,Not started
+6.2,Biosafety,Identify responsible institutional review body,G2,6.1,Review pathway memo,Authority and submission needs confirmed,Unassigned,Not started
+6.3,Biosafety,Obtain written risk and containment determination,G2,6.1;6.2,Biosafety determination,Determination covers actual materials and process,Unassigned,Not started
+6.4,Biosafety,Identify facility and training requirements,G2,6.3,Control requirements,Qualified reviewers identify applicable controls,Unassigned,Not started
+6.5,Biosafety,Confirm waste classification and disposal route,G2,6.1;6.3,Waste determination,Written route and contractor requirements documented,Unassigned,Not started
+6.6,Biosafety,Map permits and registrations,G2,6.3;6.5,Permit matrix,Authority and prerequisites assigned,Unassigned,Not started
+6.7,Biosafety,Review emergency and incident obligations,G2,6.4,Response requirements,Reporting and response owners defined,Unassigned,Not started
+6.8,Biosafety,Run G2 biosafety readiness review,G2,6.3;6.4;6.5;6.6,Gate record,No procurement or handling before approvals,Unassigned,Not started
+7.1,Organization,Compare applicant and operator models,G3,4.9,Entity options analysis,Eligibility control liability and asset ownership compared,Unassigned,Not started
+7.2,Organization,Obtain legal and tax structure review,G3,7.1,Professional review,Written review addresses intended activities,Unassigned,Not started
+7.3,Organization,Define asset ownership and disposition,G3,7.1;7.2,Asset ownership terms,Site equipment data and improvements addressed,Unassigned,Not started
+7.4,Organization,Define public-private responsibilities if applicable,G3,7.2,Responsibility terms,Roles and public obligations documented,Unassigned,Not started
+7.5,Organization,Approve applicant model for applications,G3,7.1;7.2;7.3,Entity decision,Authorized decision recorded,Unassigned,Not started
+8.1,Funding,Identify current grant notices,G3,7.5,Opportunity files,Primary-source notices and dates archived,Unassigned,Not started
+8.2,Funding,Confirm program-specific applicant eligibility,G3,8.1,Eligibility matrix,Eligibility confirmed for named entity and scope,Unassigned,Not started
+8.3,Funding,Map costs to eligible categories,G3,8.1;5.8,Cost eligibility map,Each cost linked to notice and supporting basis,Unassigned,Not started
+8.4,Funding,Validate local match source and valuation,G3,8.1;7.5,Match file,Authority allowability and valuation documented,Unassigned,Not started
+8.5,Funding,Reconcile sources and uses,G3,8.2;8.3;8.4,Funding plan,No gap or double-counted source remains hidden,Unassigned,Not started
+8.6,Funding,Model reimbursement and bridge cash needs,G3,8.5,Cash-flow model,Timing and working-capital downside are explicit,Unassigned,Not started
+8.7,Funding,Prepare grant compliance matrix,G3,8.1;8.5,Compliance matrix,Procurement records reporting and audit owners assigned,Unassigned,Not started
+8.8,Funding,Obtain partner and match letters,G3,8.4,Partner evidence,Letters accurately state commitment and conditions,Unassigned,Not started
+8.9,Funding,Authorize named grant submissions,G3,8.2;8.5;8.6;8.7;8.8,Submission approval,Approver and final submission version recorded,Unassigned,Not started
+8.10,Funding,Run G3 funding readiness review,G3,8.2;8.5;8.6;8.7;8.9,Gate record,No award likelihood or eligibility is overstated,Unassigned,Not started
+9.1,Partnerships,Confirm academic partner interest,G3,3.7,Partner letter,Scope supervision and obligations are explicit,Unassigned,Not started
+9.2,Partnerships,Confirm workforce partner interest,G3,3.7,Training pathway proposal,Partner roles and resource requirements documented,Unassigned,Not started
+9.3,Partnerships,Confirm vendor implementation support,G3,2.6,Support statement,Training commissioning and escalation boundaries defined,Unassigned,Not started
+9.4,Partnerships,Confirm fiber and utility service offers,G3,5.7;5.8,Service offers,Construction costs and service terms captured,Unassigned,Not started
+9.5,Partnerships,Maintain commitment and conflict register,G3,9.1,Partner register,Authority and conflict declarations recorded,Unassigned,Not started
+10.1,Procurement,Approve procurement plan,G4,8.10,Procurement plan,Competition and grant rules are addressed,Unassigned,Not started
+10.2,Procurement,Prepare vendor-neutral specifications,G4,5.10;2.1,Specifications,Requirements avoid unsupported sole-source assumptions,Unassigned,Not started
+10.3,Procurement,Issue authorized solicitations,G4,10.1;10.2,Solicitation record,Approval and competition evidence retained,Unassigned,Not started
+10.4,Procurement,Evaluate offers and conflicts,G4,10.3,Evaluation report,Criteria applied consistently and conflicts managed,Unassigned,Not started
+10.5,Procurement,Review contract and data terms,G4,10.4,Contract review,Liability service data and exit terms approved,Unassigned,Not started
+10.6,Procurement,Approve award and purchase order,G4,10.5,Authorization record,Funding and approval conditions satisfied,Unassigned,Not started
+10.7,Procurement,Track delivery and asset records,G4,10.6,Asset register,Receipt inspection serials and ownership recorded,Unassigned,Not started
+11.1,Design,Complete detailed design and code review,G4,5.10;6.8,Issued design,Professional stamps and reviews complete as required,Unassigned,Not started
+11.2,Design,Obtain required permits and approvals,G4,11.1;6.6,Permit set,All prerequisites and conditions tracked,Unassigned,Not started
+11.3,Design,Approve construction cost and schedule,G4,11.1;11.2,Approved baseline,Funding covers scope contingency and cash needs,Unassigned,Not started
+11.4,Design,Authorize construction notice to proceed,G4,11.3,Authorization,Separate authorized decision recorded,Unassigned,Not started
+11.5,Design,Manage construction changes,G4,11.4,Change records,Cost schedule safety and grant impacts approved,Unassigned,Not started
+11.6,Design,Inspect and document installed work,G4,11.4,Inspection records,Defects and corrective actions closed,Unassigned,Not started
+12.1,Workforce,Finalize role descriptions and qualifications,G4,8.5;6.4,Approved role descriptions,Roles align with verified workload and approved controls,Unassigned,Not started
+12.2,Workforce,Recruit and select staff,G4,12.1,Recruitment records,Process and funding authority documented,Unassigned,Not started
+12.3,Workforce,Complete onboarding and training,G5,12.2,Training records,Required competencies verified before duties,Unassigned,Not started
+12.4,Workforce,Establish coverage and succession,G5,12.2,Coverage plan,Absence and key-person risks addressed,Unassigned,Not started
+13.1,Security,Classify data and define permitted use,G3,3.7,Data classification,Customer research and operational data boundaries defined,Unassigned,Not started
+13.2,Security,Design network zones and trust boundaries,G4,13.1;5.10,Security design,Customer access cannot control safety or facility systems,Unassigned,Not started
+13.3,Security,Define identity and access controls,G4,13.2,Access model,Named accounts least privilege and review cadence defined,Unassigned,Not started
+13.4,Security,Review vendor remote access and logging,G4,2.6;13.2,Vendor security review,Remote support access scope and termination defined,Unassigned,Not started
+13.5,Security,Approve incident response and notification,G5,13.1;13.2,Incident plan,Owners and notification thresholds approved,Unassigned,Not started
+13.6,Security,Test backup and restore,G5,13.3,Restore evidence,Recovery objectives tested and accepted,Unassigned,Not started
+14.1,Commissioning,Approve commissioning and acceptance plan,G5,11.6;13.2,Commissioning plan,Test owner evidence and failure handling defined,Unassigned,Not started
+14.2,Commissioning,Verify permits inspections and closeout,G5,11.2;11.6,Approval file,Required approvals and deficiencies documented,Unassigned,Not started
+14.3,Commissioning,Verify utility and resilience systems,G5,14.1,Test records,Qualified engineer accepts documented test outcomes,Unassigned,Not started
+14.4,Commissioning,Complete vendor installation acceptance,G5,10.7;14.1,Acceptance record,Contract criteria and exceptions resolved,Unassigned,Not started
+14.5,Commissioning,Complete safety and emergency readiness review,G5,6.8;12.3,Readiness record,Required approvals training and response resources in place,Unassigned,Not started
+14.6,Commissioning,Run limited workload validation,G5,14.4;13.6,Validation report,Approved workloads meet predeclared criteria,Unassigned,Not started
+14.7,Commissioning,Approve service launch or defer,G5,14.2;14.3;14.4;14.5;14.6,Launch decision,Authorized decision includes limitations and user boundary,Unassigned,Not started
+15.1,Operations,Establish maintenance and service calendar,G5,14.7,Maintenance schedule,Vendor and facility tasks have owners and evidence,Unassigned,Not started
+15.2,Operations,Establish customer intake and support process,G5,14.7,Service workflow,Eligibility billing support and escalation documented,Unassigned,Not started
+15.3,Operations,Measure energy and service performance,G5,14.7,Metrics baseline,Whole-facility and rack measures defined separately,Unassigned,Not started
+15.4,Operations,Review actual cost and demand quarterly,G6,15.2;15.3,Quarterly review,Actuals and forecast compared against approved thresholds,Unassigned,Not started
+15.5,Operations,Conduct continuity exercise,G6,15.1,Exercise report,Findings assigned and corrective actions tracked,Unassigned,Not started
+16.1,Community,Publish evidence-qualified project update,G3,1.8;8.9,Public update,Claims reviewed against current evidence status,Unassigned,Not started
+16.2,Community,Hold structured public question sessions,G3,16.1,Question and response log,Responses and follow-ups published with privacy respected,Unassigned,Not started
+16.3,Community,Report workforce and local benefit metrics,G6,15.4,Benefit report,Method and denominator disclosed for each measure,Unassigned,Not started
+16.4,Community,Review community feedback at gate,G6,16.2;16.3,Engagement review,Unresolved concerns receive disposition and owner,Unassigned,Not started
+17.1,Closeout,Define wind-down triggers and obligations,G4,8.6;10.5,Closure plan,Funding contract site data and safety obligations addressed,Unassigned,Not started
+17.2,Closeout,Review sustainability and continuation case,G6,15.4;16.3,Continuation recommendation,Independent review considers downside and alternatives,Unassigned,Not started
+17.3,Closeout,Authorize continue revise or close,G6,17.1;17.2,Gate decision,Decision authority and conditions recorded,Unassigned,Not started
+17.4,Closeout,Complete asset and records disposition,G6,17.3,Closeout record,Grant and legal retention duties satisfied,Unassigned,Not started

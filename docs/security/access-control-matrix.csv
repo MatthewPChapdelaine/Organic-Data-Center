@@ -1,0 +1,10 @@
+role,facility_control,laboratory_records,admin_finance,customer_service,research_data,public_comms,approval_and_review
+Public visitor,None,None,None,None,None,Published materials only,Escorted access rules
+Research customer,None,None,None,Own account only,Own authorized workspace,Published materials only,Customer sponsor approval
+Lab technician,Minimum assigned operational access,Assigned duties,None,None,None,None,Supervisor and biosafety authorization
+Biologist,Approved operational functions,Assigned scientific access,None,None,Approved research scope,None,Institutional authorization
+DevOps engineer,No safety-control authority,Read-only telemetry as needed,Technical admin by change approval,Service admin,Restricted operational access,None,Security review and logged elevation
+Facilities operator,Approved facility functions,No research access,None,None,None,None,Facilities authorization
+Finance and grants staff,None,None,Assigned financial records,None,None,Approved reporting,Finance manager review
+Community liaison,None,None,None,None,None,Approved public materials,Communications approval
+System administrator,Restricted break-glass only,Restricted break-glass only,Restricted break-glass only,Platform administration,No routine research content,No publication authority,Time-limited approval and audit

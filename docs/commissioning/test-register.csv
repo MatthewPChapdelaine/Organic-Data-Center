@@ -1,0 +1,13 @@
+test_id,system,requirement_id,method,precondition,acceptance_criterion,owner,witness,status,evidence
+T-001,Electrical service,REQ-018,Inspection and test,Approved electrical design and qualified personnel,Installed service conforms to approved design,Unassigned,Engineer,Not planned,
+T-002,UPS,REQ-019,Demonstration and test,Approved critical-load plan and vendor procedure,Documented operation meets approved autonomy criteria,Unassigned,Engineer,Not planned,
+T-003,Standby generator,REQ-019,Qualified functional test,Permits and approved test procedure,Acceptable performance against engineered criteria,Unassigned,Engineer,Not planned,
+T-004,HVAC/environment,REQ-022,Measurement and analysis,Approved basis of design and calibrated instruments,Conditions within vendor-approved operating envelope,Unassigned,Engineer,Not planned,
+T-005,Network segmentation,REQ-039,Security test,Approved network design and test accounts,Customer zone cannot reach restricted control zones,Unassigned,Security reviewer,Not planned,
+T-006,Identity and access,REQ-040,Access test,Approved role matrix and accounts,Only authorized role permissions succeed,Unassigned,Security reviewer,Not planned,
+T-007,Backup and restore,REQ-042,Restore test,Approved backup scope and recovery procedure,Data restored within approved recovery objectives,Unassigned,Technical reviewer,Not planned,
+T-008,Vendor acceptance,REQ-009,Inspection and demonstration,Delivered configuration and contract acceptance criteria,All contractual criteria passed or exceptions approved,Unassigned,Procurement reviewer,Not planned,
+T-009,Workload validation,REQ-011,Controlled workload test,Approved research scope and safe configuration,Predefined workload criteria met and limitations recorded,Unassigned,Research reviewer,Not planned,
+T-010,Energy metering,REQ-045,Measurement,Metering boundary and method approved,Rack and whole-facility readings separable and reproducible,Unassigned,Facilities reviewer,Not planned,
+T-011,Emergency communication,REQ-026,Tabletop exercise,Approved contacts and scenarios,Notification and escalation owners respond as specified,Unassigned,Safety reviewer,Not planned,
+T-012,Operational handover,REQ-046,Record review,All required tests and approvals available,No blocking defect or missing approval remains,Unassigned,Sponsor,Not planned,

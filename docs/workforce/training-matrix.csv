@@ -1,0 +1,13 @@
+training_id,role_or_group,topic,required_before_duty,refresher_or_trigger,evidence_owner,status
+TR-01,All employees,Site orientation and emergency contacts,Yes,Annual and site changes,Operations lead,Not defined
+TR-02,All employees,Incident reporting and stop-work authority,Yes,Annual and after incident,Safety lead,Not defined
+TR-03,Authorized laboratory staff,Institution-approved biosafety training,Yes,Per institutional determination,Biosafety lead,Not defined
+TR-04,Authorized laboratory staff,Approved site-specific procedures,Yes,Procedure revision or competency lapse,Biosafety lead,Not defined
+TR-05,Facilities staff,Electrical and generator safety,Yes,Per employer and equipment requirements,Facilities lead,Not defined
+TR-06,Facilities staff,HVAC alarms and approved response,Yes,System or procedure change,Facilities lead,Not defined
+TR-07,DevOps and admins,Identity access and incident response,Yes,Annual and major system changes,Security lead,Not defined
+TR-08,Finance and grants,Cost allowability procurement and records,Yes,New award or rule change,Finance lead,Not defined
+TR-09,Customer support,Privacy customer terms and escalation,Yes,Service change,Service lead,Not defined
+TR-10,Public spokesperson,Claim qualification and approvals,Yes,Material public update,Community liaison,Not defined
+TR-11,Contractors,Site access and safety orientation,Before site access,Scope or hazard changes,Facilities lead,Not defined
+TR-12,Management,Continuity and wind-down responsibilities,Before launch,Exercise or organization change,Project lead,Not defined

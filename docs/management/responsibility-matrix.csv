@@ -1,0 +1,16 @@
+activity,sponsor,project_lead,technical_lead,biosafety_lead,finance_grants,community_liaison,qualified_professional
+Approve feasibility authority,A,R,I,I,C,C,I
+Maintain integrated schedule and WBS,I,A/R,C,C,C,C,I
+Validate product and workload claims,I,C,A/R,C,I,I,C
+Approve site selection,A,R,C,C,C,C,C
+Determine biosafety pathway,I,C,C,A/R,I,I,C
+Confirm applicant and grant eligibility,A,C,I,I,R,I,C
+Approve sources and uses,A,C,C,C,R,I,C
+Approve public claims,A,R,C,C,C,R,I
+Approve detailed engineering basis,A,C,R,C,C,I,A/R
+Approve procurement,A,R,C,C,R,I,C
+Approve construction authorization,A,R,C,C,C,I,C
+Approve customer data boundaries,A,C,R,C,C,I,C
+Approve service launch,A,R,C,C,C,C,C
+Manage incident response,I,A,C,R,I,C,C
+Approve continuation or closure,A,R,C,C,C,C,I
