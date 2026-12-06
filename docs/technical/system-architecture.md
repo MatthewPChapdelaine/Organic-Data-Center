@@ -24,6 +24,10 @@ vendor specification, or authorization to install biological materials.
    filtration, gas systems if required, fire and life safety, physical access,
    and network service.
 
+The proposed utility, storage, backup, metering, and energy-management
+architecture is described in the [Industry 5.0 power system](industry-5.0-power-system.md)
+concept. Its experimental algae pathways are not assumed facility supplies.
+
 ## Boundary and trust principles
 
 - Keep laboratory control and business/research networks segmented. The

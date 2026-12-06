@@ -1,5 +1,10 @@
 # Power and utilities
 
+The integrated Industry 5.0 concept, including gravity storage, algae-energy
+research boundaries, human-centered controls, and engineering gates, is
+documented in [Industry 5.0 power system](industry-5.0-power-system.md). That
+concept is not a construction design or authorization.
+
 ## Separate compute from total facility load
 
 The supplied documents cite approximately 850–1,000 W for one 30-unit
@@ -23,6 +28,9 @@ gas systems, pumps, battery charging, and standby-generator auxiliaries.
 | Lighting / general loads | TBD | Electrical design and occupancy assumptions |
 | UPS losses / recharge | TBD | Selected topology, autonomy, and recovery profile |
 | Standby generation | 20–30 kW proposed by source | Engineer's critical-load and starting-current study; fuel and emissions review |
+| Gravity storage | No capacity assumed | Site/product-specific performance, structural, interconnection, safety, and lifecycle review |
+| Optional renewable generation | No capacity assumed | Site resource, structural, interconnection, winter-yield, and lifecycle study |
+| Algae research/process loads | No capacity or output assumed | Separately approved scope, process balance, safety review, and independent metering |
 
 ## Energy calculation
 
@@ -46,3 +54,19 @@ HVAC variation.
 
 The source's generator size and grid-impact claims are not engineering
 recommendations. A licensed engineer must define and verify the design.
+
+## Power-system concept
+
+Use utility service as the planning baseline. Distinguish the UPS's no-break
+and safe-shutdown role from longer-duration backup, and consider gravity
+storage only as a conditional, vendor-verified energy-storage option. Storage
+does not generate energy. Do not size critical service around speculative
+algae-derived electricity or biodiesel. Algae-based power and bioillumination
+are optional, separately governed research demonstrations; bioillumination is
+not building or emergency lighting. See the linked concept for operating
+priorities, Industry 5.0 crosswalk, evidence gates, and performance measures.
+
+Before any system is sized, define critical loads, allowable interruption,
+safe-state behavior, and autonomy; collect equipment and site data; and obtain
+qualified electrical, mechanical, safety, and regulatory review. Meter whole
+facility, rack, major process, storage, and generation boundaries separately.

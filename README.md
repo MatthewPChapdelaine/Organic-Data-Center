@@ -33,7 +33,7 @@ have been passed.
 | Area | Contents |
 |---|---|
 | Project controls | [Charter](docs/project-charter.md), [stage gates](docs/implementation/stage-gates.md), [decision log](docs/governance/decision-log.md) |
-| Technical concept | [System architecture](docs/technical/system-architecture.md), [facility program](docs/technical/facility-program.md), [power and utilities](docs/technical/power-and-utilities.md) |
+| Technical concept | [System architecture](docs/technical/system-architecture.md), [facility program](docs/technical/facility-program.md), [power and utilities](docs/technical/power-and-utilities.md), [Industry 5.0 power system](docs/technical/industry-5.0-power-system.md) |
 | Research and service | [Service concept](docs/research/compute-service.md), [validation plan](docs/implementation/validation-plan.md) |
 | Safety and compliance | [Regulatory pathway](docs/safety/regulatory-pathway.md), [biosafety governance](docs/safety/biosafety-governance.md), [waste and environmental controls](docs/safety/waste-and-environmental-controls.md) |
 | Funding and economics | [Funding strategy](docs/funding/funding-strategy.md), [planning budget](docs/funding/planning-budget.md), [funding pipeline](docs/funding/funding-pipeline.csv) |
